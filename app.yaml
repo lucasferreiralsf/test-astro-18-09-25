@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: test-astro-18-09-25
+owner: lucasferreiralsf
+package: .
